@@ -1,0 +1,89 @@
+{
+  "longitude": -119.306607,
+  "input_id": "0658537d-3320-467d-9ceb-6941df556309",
+  "link": "https://www.google.com/maps/place/Cornerstone+Creek+Construction/data=!4m7!3m6!1s0x809525dd15c9f969:0x660f363fb699de36!8m2!3d37.2695056!4d-119.306607!16s%2Fg%2F12hk7ph5_!19sChIJafnJFd0llYARNt6Ztj82D2Y?authuser=0&hl=en&g_ep=EgoyMDI2MTIxNi4wIJJjKgBIAVAD&rclk=1",
+  "cid": "7354156363793686070",
+  "title": "Cornerstone Creek Construction",
+  "categories": [
+    "General contractor",
+    "Bathroom remodeler",
+    "Construction company",
+    "Service establishment",
+    "Home builder",
+    "Kitchen remodeler",
+    "Roofing contractor"
+  ],
+  "category": "General contractor",
+  "address": "",
+  "open_hours": {},
+  "popular_times": {},
+  "web_site": "",
+  "phone": "(559) 799-7207",
+  "plus_code": "",
+  "review_count": 1,
+  "review_rating": 4,
+  "reviews_per_rating": {
+    "1": 0,
+    "2": 0,
+    "3": 0,
+    "4": 1,
+    "5": 0
+  },
+  "latitude": 37.269505599999995,
+  "longtitude": -119.306607,
+  "status": "",
+  "description": "",
+  "reviews_link": "",
+  "thumbnail": "https://lh3.googleusercontent.com/grass-cs/AL4_8WiJJSVaEBXZ8VnxT0REke7TXlMC0derHP8m8200W6kLYJeFl78djFxtQRRTCYo-PR10WDo9Q54Y13x0Sp4eTOj8DG4NeO4hpykjCFe7L_4ZSEfqY0AxXOJxqICcornAnjiVEnpxlg=w408-h544-k-no",
+  "timezone": "America/Los_Angeles",
+  "price_range": "",
+  "data_id": "0x809525dd15c9f969:0x660f363fb699de36",
+  "street_view_url": "",
+  "place_id": "ChIJafnJFd0llYARNt6Ztj82D2Y",
+  "images": [],
+  "reservations": null,
+  "order_online": null,
+  "menu": {
+    "link": "",
+    "source": ""
+  },
+  "owner": {
+    "id": "109687895959181865573",
+    "name": "Cornerstone Creek Construction (Owner)",
+    "link": "https://www.google.com/maps/contrib/109687895959181865573"
+  },
+  "complete_address": {
+    "borough": "",
+    "street": "",
+    "city": "",
+    "postal_code": "",
+    "state": "",
+    "country": ""
+  },
+  "credit_cards_accepted": null,
+  "about": null,
+  "user_reviews": [
+    {
+      "Name": "Erica Renee",
+      "ProfilePicture": "https://lh3.googleusercontent.com/a/ACg8ocJvI8UBFuSWPCsibr0QcPXXwoZ38xYI7pti4L0duPrATGw4Ww=s120-c-rp-mo-br100",
+      "Rating": 4,
+      "Description": "",
+      "Images": null,
+      "When": "8 years ago",
+      "review_id": "ChdDSUhNMG9nS0VJQ0FnSUNnN3FEajd3RRAB",
+      "source": "Google",
+      "rating_scale": 5,
+      "rating_float": 4,
+      "author_url": "https://www.google.com/maps/contrib/115604354812471210214/reviews?hl=en-US",
+      "posted_at_unix_micros": 1533009986149000,
+      "updated_at_unix_micros": 1533009986149000,
+      "language": "",
+      "translated_lang": "",
+      "text_original": "",
+      "text_translated": "",
+      "published_at": "2018-07-31T04:06:26.149Z"
+    }
+  ],
+  "user_reviews_extended": null,
+  "emails": null
+}
